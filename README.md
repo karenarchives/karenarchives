@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Heyyy+I'm+Iyad+%F0%9F%91%8B;Learning+JavaScript;Building+POS+Systems+for+UMKM;Open+for+Freelance+Projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Heyyy+I'm+Karen+%F0%9F%91%8B;Learning+JavaScript;Building+POS+Systems+for+UMKM;Open+for+Freelance+Projects" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Tangerang-bd93f9?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Location-Bandung-bd93f9?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Open_to_Work-50fa7b?style=for-the-badge" />
 </p>
 
@@ -37,8 +37,5 @@
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/itsme.rensz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.tiktok.com/@karen.archives"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/karenaguswelas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:karenarchivesmail@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/karenarchives"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
