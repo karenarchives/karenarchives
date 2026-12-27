@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./profile-banner (2).svg" width="100%" />
+    <img src="./karen-banner.svg" width="100%" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 ## 👨‍💻 About Me
 
 <p align="center">
-  <img src="./about-card.svg" width="100%" />
+  <img src="./about-karen.svg" width="100%" />
 </p>
 
 ## 🛠️ Languages and Tools
