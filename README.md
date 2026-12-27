@@ -1,55 +1,48 @@
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/familiar-hero-dark.svg">
-  <img alt="Pixel art of Teasel, an elder ember fox, in a forest clearing with karenarchives. Happy, 13 days into a streak. 2,025 contributions in the last year, and 23 fireflies for 23 active days in the last thirty." src="./assets/familiar-hero-light.svg" width="100%">
-</picture>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=150&text=Hi,%20I'm%20Satria%20Bahari&fontSize=50&fontColor=fdd935&fontAlignY=45&animation=twinkling&desc=A%20Web%20and%20Mobile%20%20Developer&descSize=30&descAlignY=85&section=header" /> 
+ 
+I'm Karen Agus Welas, a student majoring in Informatics Engineering at the Sunan Gunung Djati State Islamic University Bandung. I have a strong interest in frontend development. With a solid foundation in JavaScript and TypeScript, as well as a comprehensive understanding of various frontend libraries and frameworks, I have navigated the ever-evolving landscape of web development with enthusiasm and dedication. 
+ 
+I focus on creating web applications that not only provide precise experiences but are also user-friendly. My specialization includes JavaScript and TypeScript, along with frameworks such as React, Vite, and Next.js. As a quick learner and adaptive thinker, I thrive in a dynamic environment where innovation is a driving force. My collaborative nature allows me to seamlessly integrate with teams, contributing not only to my technical skills but also embodying a humble attitude that values input from every team member.
 
-<p align="center"><b>karenarchives</b><br>Systems engineer. I build storage engines and the tools around them.</p>
+[![Mail Badge](https://img.shields.io/badge/-satriaabaharii@gmail.com-dc2626?style=flat&labelColor=dc2626&logo=gmail&logoColor=white)](mailto:satriaabaharii@gmail.com)
+[![Instagram Badge](https://img.shields.io/badge/-@satriabaharii__-c026d3?style=flat&labelColor=c026d3&logo=instagram&logoColor=white)](https://instagram.com/satriabaharii_) 
+[![Linkedin Badge](https://img.shields.io/badge/-satriabahari-0284c7?style=flat&labelColor=0284c7&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satria-bahari/) 
+[![Tiktok](https://img.shields.io/badge/-satriaabaharii-171717?style=flat&labelColor=171717&logo=tiktok&logoColor=white)](https://www.tiktok.com/@satriaabaharii/)
+[![](https://komarev.com/ghpvc/?username=satriabahari&color=blue&label=Profile%20Views)](https://github.com/satriabahari/satriabahari)
+[![](https://img.shields.io/github/followers/satriabahari?label=GitHub%20Followers)](https://github.com/satriabahari)
 
-<p align="center"><a href="https://example.com/"><img src="./assets/links/website.svg" alt="example.com" height="28"></a> <a href="mailto:karenarchivesmail@gmail.com"><img src="./assets/links/email.svg" alt="karenarchivesmail@gmail.com" height="28"></a></p>
+### Core Tech Stacks
+![My Skills](https://skillicons.dev/icons?i=ts,react,next,tailwind,kotlin)
 
-<p align="center"><b>Support my work</b><br><a href="https://github.com/sponsors/sample-user"><img src="./assets/links/githubsponsors.svg" alt="GitHub Sponsors" height="28"></a></p>
+### Other Tech Stacks
 
-I work on the boring, load-bearing parts of software — storage, build systems, and the protocols in between. Lately that means **tidewater**, a time-series store that runs on hardware most databases would refuse to boot on.
+![My Skills](https://skillicons.dev/icons?perline=9&i=html,css,bootstrap,js,vite,astro,nodejs,express,php,laravel,golang,redux,prisma,mysql,postgres,firebase,supabase)
 
-**Working on:** Writing a columnar compaction scheduler and a long post about why it was harder than expected.
+### Tools
 
-#### Care card
+![My Skills](https://skillicons.dev/icons?i=vscode,androidstudio,postman,github,notion)
+<!--
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/familiar-panel-dark.svg">
-  <img alt="Growth stages by contributions in the last year: Egg from 0, Hatchling from 1, Young from 150, Grown from 600, Elder from 2,000. Teasel is at elder with 2,025. Longest streak: 21 days." src="./assets/familiar-panel-light.svg" width="100%">
-</picture>
-</p>
+### Others
 
-#### Projects
+![My Skills](https://skillicons.dev/icons?i=npm,yarn,bun,netlify,vercel,stackoverflow)
+-->
 
-- **[tidewater](https://github.com/sample-user/tidewater)** · Streaming time-series store for sensor fleets. Append-only, compressed, queryable at the edge.  
-  <sub>Rust · ★ 2.1k</sub>
-- **[loom-ui](https://github.com/sample-user/loom-ui)** · Headless component primitives with typed state machines and zero runtime CSS.  
-  <sub>TypeScript · ★ 868</sub>
-- **[kiln](https://github.com/sample-user/kiln)** · Reproducible build cache that fits in a single static binary.  
-  <sub>Go · ★ 412</sub>
-- **[fieldnotes](https://github.com/sample-user/fieldnotes)** · Essays and working notes on distributed systems, written in public.  
-  <sub>MDX · ★ 157</sub>
+### Statistics
 
-<details>
-<summary><sub>How to read this</sub></summary>
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=satriabahari&theme=maroongold&show_icons=true&)
 
-- **Species** comes from the main language across public repositories, and the scarf is that language’s colour.
-- **Growth** comes from contributions in the last year: hatchling from 1, young from 150, grown from 600, elder from 2,000.
-- **Mood** comes from the current streak: asleep at 0 days, calm from 1, happy from 3, thriving from 14.
-- **Fireflies:** one for each active day in the last thirty.
+<!---
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=satriabahari&theme=maroongold&card_width=470)
 
-<sub>Artwork: original animated SVG, generated by README Templates · template: Familiar. Motion stops if your system asks for reduced motion.</sub>
+[![GitHub Streak](https://streak-stats.demolab.com?user=satriabahari&theme=maroongold)](https://git.io/streak-stats)
 
-</details>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=satriabahari&theme=maroongold" alt="GitHub Streak" /></a>
+--->
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/familiar-end-dark.svg">
-  <img alt="Teasel asleep in the clearing. Quietly now. Thanks for visiting." src="./assets/familiar-end-light.svg" width="100%">
-</picture>
-</p>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=satriabahari&card_width=495&langs_count=7&layout=compact&theme=maroongold)
+
+![WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=@satriabahari&langs_count=7&layout=compact&theme=maroongold)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=100&section=footer" />
+
