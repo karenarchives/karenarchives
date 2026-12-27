@@ -1,40 +1,27 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=150&text=Hi,%20I'm%20Karen%20Agus%20Welas&fontSize=50&fontColor=fdd935&fontAlignY=45&animation=twinkling&desc=A%20Web%20and%20Mobile%20%20Developer&descSize=30&descAlignY=85&section=header" /> 
- 
-I'm Karen Agus Welas, a student majoring in Informatics Engineering at the Sunan Gunung Djati State Islamic University Bandung. I have a strong interest in frontend development. With a solid foundation in JavaScript and TypeScript, as well as a comprehensive understanding of various frontend libraries and frameworks, I have navigated the ever-evolving landscape of web development with enthusiasm and dedication. 
- 
-I focus on creating web applications that not only provide precise experiences but are also user-friendly. My specialization includes JavaScript and TypeScript, along with frameworks such as React, Vite, and Next.js. As a quick learner and adaptive thinker, I thrive in a dynamic environment where innovation is a driving force. My collaborative nature allows me to seamlessly integrate with teams, contributing not only to my technical skills but also embodying a humble attitude that values input from every team member.
+<p align="center">
+    <img src="./profile-banner (2).svg" width="100%" />
+</p>
 
-[![Mail Badge](https://img.shields.io/badge/-karenarchivesmail@gmail.com-dc2626?style=flat&labelColor=dc2626&logo=gmail&logoColor=white)](mailto:karenarchivesmail@gmail.com)
-[![Instagram Badge](https://img.shields.io/badge/-@itsme.rensz-c026d3?style=flat&labelColor=c026d3&logo=instagram&logoColor=white)](https://instagram.com/itsme.rensz) 
-[![Linkedin Badge](https://img.shields.io/badge/-karenaguswelas-0284c7?style=flat&labelColor=0284c7&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karenaguswelas/) 
-[![Tiktok](https://img.shields.io/badge/-karen.archives-171717?style=flat&labelColor=171717&logo=tiktok&logoColor=white)](https://www.tiktok.com/@karen.archives/)
-[![](https://komarev.com/ghpvc/?username=karenarchives&color=blue&label=Profile%20Views)](https://github.com/karenarchives/karenarchives)
-[![](https://img.shields.io/github/followers/karenarchives?label=GitHub%20Followers)](https://github.com/karenarchives)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Heyyy+I'm+Iyad+%F0%9F%91%8B;Learning+JavaScript;Building+POS+Systems+for+UMKM;Open+for+Freelance+Projects" />
+</p>
 
-### Core Tech Stacks
-![My Skills](https://skillicons.dev/icons?i=ts,react,next,tailwind,kotlin)
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Tangerang-bd93f9?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Work-50fa7b?style=for-the-badge" />
+</p>
 
-### Other Tech Stacks
+## 👨‍💻 About Me
 
-![My Skills](https://skillicons.dev/icons?perline=9&i=html,css,bootstrap,js,vite,astro,nodejs,express,php,laravel,golang,redux,prisma,mysql,postgres,firebase,supabase)
+<p align="center">
+  <img src="./about-card.svg" width="100%" />
+</p>
 
-### Tools
+## 🛠️ Languages and Tools
 
-![My Skills](https://skillicons.dev/icons?i=vscode,androidstudio,postman,github,notion)
-<!--
-
-### Others
-
-![My Skills](https://skillicons.dev/icons?i=npm,yarn,bun,netlify,vercel,stackoverflow)
--->
-
-### Statistics
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=karenarchives&theme=maroongold&show_icons=true&)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=karenarchives&theme=maroongold&card_width=470)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=karenarchives&theme=maroongold)](https://git.io/streak-stats)
+<p align="center">
+  <img src="./tools-card.svg" width="100%" />
+</p>
 
 ## 🐍 Contribution Snake
 
@@ -43,13 +30,15 @@ I focus on creating web applications that not only provide precise experiences b
   <img src="./profile/snake.svg" width="100%" />
 </p>
 
+## 🔗 Connect with me
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=satriabahari&theme=maroongold" alt="GitHub Streak" /></a>
---->
+<p align="center">
+  <img src="./connect-card.svg" width="100%" />
+</p>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=satriabahari&card_width=495&langs_count=7&layout=compact&theme=maroongold)
-
-![WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=@satriabahari&langs_count=7&layout=compact&theme=maroongold)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:260000,100:b30000&height=100&section=footer" />
-
+<p align="center">
+  <a href="https://www.instagram.com/sy_yadd"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@sy_yadd"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-iyad-diya-ulhaq-a86049413"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:muhammadiyaddiyaulhaq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
