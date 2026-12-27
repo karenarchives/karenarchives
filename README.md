@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./sentry-banner.svg" width="100%" />
+    <img src="./karen-banner.svg" width="100%" />
 </p>
 
 <p align="center">
