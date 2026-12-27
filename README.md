@@ -37,6 +37,14 @@ I focus on creating web applications that not only provide precise experiences b
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=karenarchives&theme=maroongold)](https://git.io/streak-stats)
 
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="./snake-bar.svg" width="100%" /><br/>
+  <img src="./profile/snake.svg" width="100%" />
+</p>
+
+
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=satriabahari&theme=maroongold" alt="GitHub Streak" /></a>
 --->
 
