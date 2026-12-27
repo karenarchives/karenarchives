@@ -32,7 +32,6 @@ I focus on creating web applications that not only provide precise experiences b
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=karenarchives&theme=maroongold&show_icons=true&)
 
-<!---
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=karenarchives&theme=maroongold&card_width=470)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=karenarchives&theme=maroongold)](https://git.io/streak-stats)
