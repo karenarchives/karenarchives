@@ -30,12 +30,12 @@ I focus on creating web applications that not only provide precise experiences b
 
 ### Statistics
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=satriabahari&theme=maroongold&show_icons=true&)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=karenarchives&theme=maroongold&show_icons=true&)
 
 <!---
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=satriabahari&theme=maroongold&card_width=470)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=karenarchives&theme=maroongold&card_width=470)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=satriabahari&theme=maroongold)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=karenarchives&theme=maroongold)](https://git.io/streak-stats)
 
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=satriabahari&theme=maroongold" alt="GitHub Streak" /></a>
 --->
