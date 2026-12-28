@@ -50,4 +50,4 @@
 - **Course:** HTML, Git & GitHub, debugging, API, Excel, dan prompt engineering di Claude AI
 
 ## 🎮 Main Tic Tac Toe
-[**▶ Tantang komputernya**](https://karenarchives.github.io/karenarchives/game.html)
+https://karenarchives.github.io/karenarchives/game.html
