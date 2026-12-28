@@ -48,3 +48,6 @@
 - **Spesialisasi:** Git and GitHub (10 jam), Troubleshooting & Debugging (4 jam)
 - **Short class:** AI for Work Productivity, Intro to Business Development, VLOOKUP/HLOOKUP & Index Match, IELTS Test Preparation
 - **Course:** HTML, Git & GitHub, debugging, API, Excel, dan prompt engineering di Claude AI
+
+## 🎮 Main Tic Tac Toe
+[**▶ Tantang komputernya**](https://karenarchives.github.io/karenarchives/game.html)
