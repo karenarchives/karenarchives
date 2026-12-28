@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tic Tac Toe · Karen</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;color:#f0f6fc;font-family:'Courier New',monospace;background:radial-gradient(circle at 50% 0,#2b2008,#0a0a0f 60%)}
+main{width:min(100%,400px);text-align:center}
+h1{font-size:30px;margin:0 0 16px}h1 span{color:#ffc400}
+.row{display:flex;gap:8px;margin-bottom:12px}
+.row>*{flex:1;background:#14141c;border:1px solid #2e2a1c;border-radius:12px;padding:10px 4px;color:inherit;font:inherit}
+.row b{display:block;font-size:26px}
+.mode button{cursor:pointer}.mode button[aria-pressed=true]{background:#ffc400;color:#0a0a0f;font-weight:bold}
+.x{color:#ffc400}.o{color:#4cc9f0}
+#board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cell{aspect-ratio:1;border-radius:18px;background:#14141c;border:1px solid #2e2a1c;cursor:pointer;padding:18px;transition:transform .15s,border-color .15s}
+.cell:hover{border-color:#ffc400;transform:translateY(-3px)}
+.cell svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:12;stroke-linecap:round;filter:drop-shadow(0 0 8px currentColor)}
+.cell svg *{stroke-dasharray:100;animation:draw .35s ease-out}
+@keyframes draw{from{stroke-dashoffset:100}}
+.cell.win{border-color:currentColor;box-shadow:0 0 22px currentColor;animation:pulse .8s ease-in-out infinite alternate}
+@keyframes pulse{to{transform:scale(1.05)}}
+#status{min-height:24px;margin:16px 0}
+#again{background:#ffc400;color:#0a0a0f;border:0;border-radius:10px;padding:12px 28px;font:bold 16px 'Courier New',monospace;cursor:pointer}
+button:focus-visible{outline:3px solid #fff}
+
+body{overflow-x:hidden;background:#07060d}
+body:before,body:after{content:"";position:fixed;width:70vmax;height:70vmax;border-radius:50%;filter:blur(90px);opacity:.28;z-index:-1;animation:drift 9s ease-in-out infinite alternate}
+body:before{background:#ffb300;top:-35vmax;left:-25vmax}
+body:after{background:#0a84c6;bottom:-35vmax;right:-25vmax;animation-delay:-4s}
+@keyframes drift{to{transform:translate(12vmax,8vmax) scale(1.2)}}
+h1{font-size:34px;letter-spacing:1px;background:linear-gradient(90deg,#fff,#ffd54a,#4cc9f0,#fff) 0/300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:300%}}
+.row>*{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);backdrop-filter:blur(10px)}
+#board{position:relative;padding:14px;border-radius:28px;background:linear-gradient(145deg,rgba(255,196,0,.14),rgba(76,201,240,.14));border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 60px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.2)}
+.cell{background:linear-gradient(160deg,#1d1b2b,#0e0d17);border-color:rgba(255,255,255,.08);box-shadow:inset 0 2px 0 rgba(255,255,255,.07),0 6px 0 #05040a}
+.cell:active{transform:translateY(5px);box-shadow:0 1px 0 #05040a}
+.cell.win{background:radial-gradient(circle,color-mix(in srgb,currentColor 30%,#14141c),#14141c)}
+#line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#line line{stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-dasharray:1;animation:strike .5s ease-out both;filter:drop-shadow(0 0 10px #fff)}
+@keyframes strike{from{stroke-dashoffset:1}}
+.bit{position:fixed;width:8px;height:14px;border-radius:2px;pointer-events:none}
+#status{font-size:18px;font-weight:bold}
+
+#sky{position:fixed;inset:0;z-index:-1;pointer-events:none}
+main{perspective:900px}
+#board{transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .2s ease-out;isolation:isolate}
+#board:before{content:"";position:absolute;inset:-3px;z-index:-1;border-radius:31px;background:conic-gradient(from var(--a),#ffc400,transparent 25%,#4cc9f0 50%,transparent 75%,#ffc400);animation:spin 4s linear infinite}
+#board:after{content:"";position:absolute;inset:0;z-index:-1;border-radius:28px;background:#0d0c16}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.cell{position:relative}
+.cell:empty:hover:after{content:var(--ghost);position:absolute;inset:0;display:grid;place-items:center;font-size:54px;opacity:.25;color:#fff}
+#toast{position:fixed;left:50%;top:42%;translate:-50% -50%;padding:18px 36px;border-radius:18px;font-size:34px;font-weight:bold;white-space:nowrap;background:rgba(10,10,18,.88);border:2px solid currentColor;box-shadow:0 0 40px currentColor;pointer-events:none;z-index:5;animation:toast 1.8s both}
+@keyframes toast{0%{opacity:0;scale:.5}20%{opacity:1;scale:1.08}30%,80%{opacity:1;scale:1}100%{opacity:0;scale:1.1}}
+@media (prefers-reduced-motion:reduce){*,body:before,body:after,#board:before{animation:none!important;transition:none!important}}
+</style></head><body><canvas id="sky" aria-hidden="true"></canvas><main>
+<h1>tic tac toe<span>_</span></h1>
+<div class="row mode"><button id="cpu" aria-pressed="true">Lawan komputer</button><button id="duo" aria-pressed="false">2 pemain</button></div>
+<div class="row"><div class="x">X<b id="sx">0</b></div><div>Seri<b id="sd">0</b></div><div class="o">O<b id="so">0</b></div></div>
+<div id="board"></div>
+<p id="status" aria-live="polite"></p>
+<button id="again">Ronde baru</button>
+</main>
+<script>
+const $=i=>document.getElementById(i),L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+const ART={X:'<svg viewBox="0 0 100 100"><path pathLength="100" d="M18 18L82 82"/><path pathLength="100" d="M82 18L18 82"/></svg>',O:'<svg viewBox="0 0 100 100"><circle pathLength="100" cx="50" cy="50" r="34"/></svg>'};
+let b,turn,over,timer,solo=true,score={x:0,o:0,d:0};
+const cells=[...Array(9)].map((_,i)=>{const c=document.createElement('button');$('board').append(c);c.onclick=()=>{if(!over&&!b[i]&&!(solo&&turn==='O'))play(i)};return c});
+const win=s=>L.find(l=>b[l[0]]===s&&l.every(i=>b[i]===s));
+const free=()=>b.flatMap((v,i)=>v?[]:[i]);
+function find(s){return free().find(i=>{b[i]=s;const w=win(s);b[i]='';return w})}
+function bot(){let i=find('O')??find('X');if(i===undefined||Math.random()<.15){const f=free();i=!b[4]&&Math.random()<.7?4:f[Math.random()*f.length|0]}play(i)}
+function play(i){b[i]=turn;$('board').style.setProperty('--ghost',turn==='X'?'"○"':'"✕"');cells[i].innerHTML=ART[turn];cells[i].className='cell '+turn.toLowerCase();cells[i].setAttribute('aria-label','kotak '+(i+1)+' '+turn);
+const w=win(turn);if(w){over=true;w.forEach(k=>cells[k].classList.add('win'));score[turn.toLowerCase()]++;celebrate(w);toast(turn+' MENANG!',turn.toLowerCase());$('board').style.setProperty('--ghost','""');$('status').textContent=turn+' menang!'}
+else if(!free().length){over=true;score.d++;toast('SERI!','');$('board').style.setProperty('--ghost','""');$('status').textContent='Seri!'}
+else{turn=turn==='X'?'O':'X';$('status').textContent='Giliran '+turn;if(solo&&turn==='O')timer=setTimeout(bot,450)}
+for(const k of 'xod')$('s'+k).textContent=score[k]}
+
+function celebrate(w){
+const B=$('board'),r=B.getBoundingClientRect(),mid=i=>{const c=cells[i];return[c.offsetLeft+c.offsetWidth/2,c.offsetTop+c.offsetHeight/2]};
+const [x1,y1]=mid(w[0]),[x2,y2]=mid(w[2]);
+B.insertAdjacentHTML('beforeend',`<svg id="line"><line pathLength="1" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/></svg>`);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+for(let n=0;n<60;n++){const e=document.createElement('i');e.className='bit';e.style.cssText=`left:${r.left+r.width/2}px;top:${r.top+r.height/2}px;background:${['#ffc400','#4cc9f0','#fff','#ff6b9d'][n%4]}`;document.body.append(e);
+const a=Math.random()*6.28,d=80+Math.random()*190;
+e.animate([{transform:'none',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+120}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:900+Math.random()*600,easing:'cubic-bezier(.15,.7,.4,1)'}).onfinish=()=>e.remove()}}
+
+function toast(t,c){$('toast')?.remove();const e=document.createElement('div');e.id='toast';e.className=c;e.textContent=t;e.setAttribute('aria-hidden','true');document.body.append(e);e.onanimationend=()=>e.remove()}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,sky=$('sky'),g=sky.getContext('2d');
+const stars=[...Array(90)].map(()=>[Math.random(),Math.random(),Math.random()*1.8+.3]);
+function draw(t){sky.width=innerWidth;sky.height=innerHeight;for(const [x,y,r] of stars){g.fillStyle=`rgba(255,235,180,${.35+.35*Math.sin(t/600+x*20)})`;g.beginPath();g.arc(x*sky.width,((y-t*r/90000)%1+1)%1*sky.height,r,0,7);g.fill()}if(!calm)requestAnimationFrame(draw)}
+draw(0);
+if(!calm){addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;$('board').style.setProperty('--ry',(e.clientX/innerWidth-.5)*14+'deg');$('board').style.setProperty('--rx',(.5-e.clientY/innerHeight)*14+'deg')})}
+function reset(){$('toast')?.remove();$('line')?.remove();clearTimeout(timer);b=Array(9).fill('');turn='X';over=false;$('board').style.setProperty('--ghost','"✕"');cells.forEach((c,i)=>{c.innerHTML='';c.className='cell';c.setAttribute('aria-label','kotak '+(i+1)+' kosong')});$('status').textContent='Giliran X'}
+function mode(v){solo=v;score={x:0,o:0,d:0};for(const k of 'xod')$('s'+k).textContent=0;$('cpu').setAttribute('aria-pressed',v);$('duo').setAttribute('aria-pressed',!v);reset()}
+$('cpu').onclick=()=>mode(true);$('duo').onclick=()=>mode(false);$('again').onclick=reset;reset();
+</script></body></html>
