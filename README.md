@@ -53,6 +53,6 @@
 
 <p align="center">
   <a href="https://karenarchives.github.io/karenarchives/game.html">
-    <img src="./preview-game.svg" width="80%" alt="Main Tic Tac Toe" />
+    <img src="./preview-game (1).svg" width="80%" alt="Main Tic Tac Toe" />
   </a>
 </p>
