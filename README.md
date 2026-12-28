@@ -49,6 +49,14 @@
 - **Short class:** AI for Work Productivity, Intro to Business Development, VLOOKUP/HLOOKUP & Index Match, IELTS Test Preparation
 - **Course:** HTML, Git & GitHub, debugging, API, Excel, dan prompt engineering di Claude AI
 
+## 👾 Pacman Contribution
+
+<p align="center">
+  <a href="https://karenarchives.github.io/Pacman-Game/">
+    <img src="./pacman-dark.svg" width="100%" alt="Pacman contribution graph" />
+  </a>
+</p>
+
 ## 🎮 Main Tic Tac Toe
 
 <p align="center">
