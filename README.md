@@ -1,8 +1,3 @@
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-stack?username=karenarchives&mode=dark&v=2026-12-31" />
-    <img src="https://www.gitskins.com/api/section/metro-stack?username=karenarchives&mode=dark&v=2026-12-31" width="100%" alt="Languages used by karenarchives" />
-</picture>
-
 <p align="center">
     <img src="./banner-sentry-v3.svg" width="100%" />
 </p>
@@ -27,6 +22,10 @@
 <p align="center">
   <img src="./tools-card.svg" width="100%" />
 </p>
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-stack?username=karenarchives&mode=dark&v=2026-12-31" />
+    <img src="https://www.gitskins.com/api/section/metro-stack?username=karenarchives&mode=dark&v=2026-12-31" width="100%" alt="Languages used by karenarchives" />
+</picture>
 
 ## 🐍 Contribution Snake
 
