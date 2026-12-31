@@ -1,7 +1,5 @@
 <img src="./peta-proyek.svg" width="100%" alt="Peta proyek Karen" />
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-about?username=karenarchives&mode=dark" /><img src="https://www.gitskins.com/api/section/metro-about?username=karenarchives&mode=dark" width="100%" alt="Tentang saya" /></picture>
-
 <p align="center">
     <img src="./banner-sentry-v3.svg" width="100%" />
 </p>
