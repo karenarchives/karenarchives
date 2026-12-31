@@ -1,4 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/map-graph?username=karenarchives&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F317826453%3Fv%3D4&mode=dark&v=2026-12-31" /><img src="https://www.gitskins.com/api/section/map-graph?username=karenarchives&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F317826453%3Fv%3D4&mode=light&v=2026-12-31" width="100%" alt="A map of Karen's projects" /></picture>
+<img src="./peta-proyek.svg" width="100%" alt="Peta proyek Karen" />
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-about?username=karenarchives&mode=dark" /><img src="https://www.gitskins.com/api/section/metro-about?username=karenarchives&mode=dark" width="100%" alt="Tentang saya" /></picture>
 
 <p align="center">
     <img src="./banner-sentry-v3.svg" width="100%" />
