@@ -2,9 +2,9 @@
 import base64, html, json, math, os, urllib.request
 
 USER = os.getenv("GH_USER", "karenarchives")
-MAKS = 12  # jumlah repo terbaru yang ditampilkan
+MAKS = 12 
 DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/{0}/{0}-original.svg"
-LOGO = {  # bahasa GitHub: (nama devicon, warna)
+LOGO = {
     "JavaScript": ("javascript", "#f1e05a"), "TypeScript": ("typescript", "#3178c6"),
     "Python": ("python", "#3572A5"), "HTML": ("html5", "#e34c26"),
     "CSS": ("css3", "#8a63d2"), "PHP": ("php", "#777bb4"), "Go": ("go", "#00ADD8"),
