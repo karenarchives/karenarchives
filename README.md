@@ -1,3 +1,9 @@
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=matrixtm26"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/map-graph?username=matrixtm26&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129041822%3Fu%3Dd496e49ec9853976a7d70768492c472fa41f31e4%26v%3D4&mode=dark&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=matrixtm26&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129041822%3Fu%3Dd496e49ec9853976a7d70768492c472fa41f31e4%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of TM's projects" />
+  </picture>
+</a>
+
 <img src="./peta-proyek.svg" width="100%" alt="Peta proyek Karen" />
 
 <p align="center">
