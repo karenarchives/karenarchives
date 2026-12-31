@@ -1,12 +1,7 @@
-<a href="https://github.com/karenarchives/MyAtmosphere"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=0&r=MyAtmosphere&mode=dark&v=2026-12-31" /><img src="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=0&r=MyAtmosphere&mode=dark&v=2026-12-31" width="49%" alt="MyAtmosphere" /></picture></a> <a href="https://github.com/karenarchives/Karen-Portofolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=1&r=Karen-Portofolio&mode=dark&v=2026-12-31" /><img src="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=1&r=Karen-Portofolio&mode=dark&v=2026-12-31" width="49%" alt="Karen-Portofolio" /></picture></a>
-<a href="https://github.com/karenarchives/ChatbotX"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=2&r=ChatbotX&mode=dark&v=2026-12-31" /><img src="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=2&r=ChatbotX&mode=dark&v=2026-12-31" width="49%" alt="ChatbotX" /></picture></a> <a href="https://github.com/karenarchives/Pacman-Game"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=3&r=Pacman-Game&mode=dark&v=2026-12-31" /><img src="https://www.gitskins.com/api/section/metro-card?username=karenarchives&i=3&r=Pacman-Game&mode=dark&v=2026-12-31" width="49%" alt="Pacman-Game" /></picture></a>
-
-<a href="https://www.gitskins.com/github-profile-readme-generator">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/map-graph?username=karenarchives&avatar=https%3A%2F%2Fgithub.com%2Fkarenarchives.png&mode=dark&v=2026-12-31" />
-    <img src="https://www.gitskins.com/api/section/map-graph?username=karenarchives&avatar=https%3A%2F%2Fgithub.com%2Fkarenarchives.png&mode=dark&v=2026-12-31" width="100%" alt="Peta proyek Karen" />
-  </picture>
-</a>
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-stack?username=karenarchives&mode=dark&v=2026-12-31" />
+    <img src="https://www.gitskins.com/api/section/metro-stack?username=karenarchives&mode=dark&v=2026-12-31" width="100%" alt="Languages used by karenarchives" />
+</picture>
 
 <p align="center">
     <img src="./banner-sentry-v3.svg" width="100%" />
